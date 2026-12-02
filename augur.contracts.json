@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "contractsDir": "tests/contracts",
+  "importFrom": "./contract-runtime.mjs",
+  "runtimeFile": "tests/contracts/contract-runtime.mjs",
+  "contracts": [
+    {
+      "id": "C-1",
+      "criterion": "C-1 readFastXmlParserLock(lock): fast-xml-parser のロック済みバージョンが 5.12.1 以上の 5 系である",
+      "symbol": "readFastXmlParserLock",
+      "file": "tests/contracts/fast-xml-parser-lock.mjs",
+      "module": "tests/contracts/fast-xml-parser-lock.contract.mjs",
+      "mode": "enforce",
+      "sample": 1
+    }
+  ]
+}

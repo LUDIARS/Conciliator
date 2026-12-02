@@ -1,0 +1,7 @@
+{
+  "service": "conciliator",
+  "include": ["tests/contracts/fast-xml-parser-lock.mjs"],
+  "rules": {
+    "contract-wrap": true
+  }
+}
